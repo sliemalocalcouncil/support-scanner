@@ -1,9 +1,9 @@
 {
   "scan_type": "universe",
-  "finished_at": "2026-12-03T22:06:27Z",
+  "finished_at": "2026-12-04T11:34:01Z",
   "ticker_count": 125,
   "primary_count": 8,
   "monitor_count": 4,
   "failed_count": 0,
-  "cache_rows": 22122
+  "cache_rows": 22038
 }
